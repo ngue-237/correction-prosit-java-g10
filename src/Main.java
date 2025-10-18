@@ -23,6 +23,10 @@ public class Main {
         System.out.println(p3);
 
 
+Magasin magasin = new Magasin(1, "tkc" );
 
+magasin.ajouteProduit(p1);
+magasin.ajouteProduit(p2);
+magasin.affiche();
     }
-}
+ }
